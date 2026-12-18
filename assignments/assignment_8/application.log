@@ -1,0 +1,5 @@
+2026-10-27 09:00:00 INFO Application started
+2026-10-27 09:05:12 WARNING Disk space is running low
+2026-10-27 09:10:45 INFO User logged in
+2026-10-27 09:15:30 ERROR Database connection failed
+2026-10-27 09:20:00 INFO Retry completed successfully

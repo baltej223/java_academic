@@ -1,0 +1,7 @@
+Log Analysis Report
+==================
+Input file: application.log
+Total log entries: 5
+ERROR entries: 1
+WARNING entries: 1
+Filtered entries saved to: filtered_logs.txt
