@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-12-17T12:45:02.943735626Z</date>
+  <millis>1797511502943</millis>
+  <nanos>735626</nanos>
+  <sequence>1</sequence>
+  <logger>FilterExample</logger>
+  <level>WARNING</level>
+  <class>FilterExample</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>shit</message>
+</record>
+</log>

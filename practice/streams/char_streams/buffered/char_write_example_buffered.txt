@@ -1,0 +1,1 @@
+This is the string which I want to write to the file using buffered writter which comes under chracter streams in java
